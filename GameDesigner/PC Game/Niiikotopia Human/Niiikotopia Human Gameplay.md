@@ -60,7 +60,7 @@ flowchart LR
 
 ### 3.3 The Charcoal Signboard & Language Translation Mini-Game
 - **Diegetic Communication:**
-  - In Acts 1–2, before Ethan understands Niiiko vocal chirps, dialogue occurs through **Nya’s Charcoal Signboards**.
+  - In Acts 1–2, before Ethan understands Niiiko vocal chirps, dialogue occurs through **Eve’s Charcoal Signboards**.
   - Players engage in an intuitive symbol-association interface: matching pictograms (a bed, a bowl, a broken gear, a skull) with Ethan's internal monologue thoughts to communicate intent.
 
 ---
@@ -127,4 +127,4 @@ During Acts 5–7, combat is defined not just by killing enemies, but by **savin
    - Ethan must sprint into incoming fire, physically scoop the unconscious Niiiko onto his shoulder, and carry them to the safety of the underground bunker before the harvester tethers them.
 2. **The Ark Construction Barricade:**
    - Players allocate scavenged metals and fuel canisters to Tania’s engineering team.
-   - Fortifying the launch silo gates reduces drone breach rates, giving Nya the critical time needed to spin up the Ark’s atmospheric thrusters.
+   - Fortifying the launch silo gates reduces drone breach rates, giving Eve the critical time needed to spin up the Ark’s atmospheric thrusters.

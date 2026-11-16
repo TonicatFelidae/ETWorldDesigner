@@ -57,7 +57,7 @@ graph TD
 
 One of the most poignant world details is the **Plastic Name Tags**:
 
-- **The Corporate Reality:** When the bio-scientists created the first generation, each infant Niiiko was clipped with a durable, non-biodegradable polymer barcode tag around their neck (e.g., `SPECIMEN-0012-NYA`, `ASSET-0418-TANIA`, `WILD-0801-LILY`).
+- **The Corporate Reality:** When the bio-scientists created the first generation, each infant Niiiko was clipped with a durable, non-biodegradable polymer barcode tag around their neck (e.g., `SPECIMEN-0012-EVE`, `ASSET-0418-TANIA`, `WILD-0801-LILY`).
 - **The Niiiko Mythos:** Lacking knowledge of colonial science, the Niiikos grew to revere these tags as sacred gifts from the "Ancient Creators" (The Tall Ones). To a Niiiko, the tag is their true soul-name, proving that they are unique, loved, and part of the village family.
 - **The Thematic Contrast:** Ethan is a legally registered human who was stripped of his name and reduced to a barcode number (`#7412`). The Niiikos were created as barcode numbers, yet elevated their tags into holy symbols of love and personhood.
 

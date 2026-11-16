@@ -54,15 +54,15 @@ flowchart TD
 
 #### Scene 1.4 — *The Girl in the Coat*
 - **Setting:** Edge of the Forest Trail.
-- **Narrative Beat:** The crowd parts. A small Niiiko wearing an adult human lab coat with sleeves dragged through mud steps forward. It is **Nya**. She holds up a slab of charred wood with a crude charcoal drawing of a steaming bowl and a bed. She tilts her head and chirps softly. Ethan collapses from blood loss.
+- **Narrative Beat:** The crowd parts. A small Niiiko wearing an adult human lab coat with sleeves dragged through mud steps forward. It is **Evelyn (Eve)**. She holds up a slab of charred wood with a crude charcoal drawing of a steaming bowl and a bed. She tilts her head and chirps softly. Ethan collapses from blood loss.
 
 ---
 
 ### Act 2: The Livestock Ledger (Greed & Calculation)
 
 #### Scene 2.1 — *Charcoal & Broth*
-- **Setting:** Nya's Communal Hut.
-- **Narrative Beat:** Ethan wakes to the smell of wild vegetable broth. Nya sits beside him, patiently drawing symbols on boards. She points to her chest: *"Nya."* She points to him: he grunts *"Ethan."* When Ethan inspects her plastic collar tag (`SPECIMEN-CAT-0012-NYA`), the truth hits him like an electric baton: **This entire planet is an abandoned corporate bio-farm.**
+- **Setting:** Evelyn's (Eve's) Communal Hut.
+- **Narrative Beat:** Ethan wakes to the smell of wild vegetable broth. Eve sits beside him, patiently drawing symbols on boards. She points to her chest: *"Eve."* She points to him: he grunts *"Ethan."* When Ethan inspects her plastic collar tag (`SPECIMEN-CAT-0012-EVE`), the truth hits him like an electric baton: **This entire planet is an abandoned corporate bio-farm.**
 
 #### Scene 2.2 — *Black Market Math*
 - **Setting:** Village Center & Sacred Tree.
@@ -70,7 +70,7 @@ flowchart TD
 
 #### Scene 2.3 — *The Spark & The Blade*
 - **Setting:** Salvage Workshop & Scrap Grotto.
-- **Narrative Beat:** Nya introduces Ethan to **Tania**, a frantic mechanic with cybernetic antenna gear welded to her skull, and **Lily**, a wild forest scavenger covered in scratches. Tania gasps with pure joy at Ethan’s shuttle engine schematics, agreeing to fix the core. Lily, however, bares her fangs, sniffing the foul chemical stink of prison sludge on Ethan's coat. She whispers to Tania: *"He is a wolf. Cut his throat while he sleeps."*
+- **Narrative Beat:** Eve introduces Ethan to **Tania**, a frantic mechanic with cybernetic antenna gear welded to her skull, and **Lily**, a wild forest scavenger covered in scratches. Tania gasps with pure joy at Ethan’s shuttle engine schematics, agreeing to fix the core. Lily, however, bares her fangs, sniffing the foul chemical stink of prison sludge on Ethan's coat. She whispers to Tania: *"He is a wolf. Cut his throat while he sleeps."*
 
 ---
 
@@ -86,7 +86,7 @@ flowchart TD
 
 #### Scene 3.3 — *What is a Human?*
 - **Setting:** Shuttle Hull under Starlight.
-- **Narrative Beat:** Late at night, Tania sits atop the ship's wing with Ethan while soldering fiber lines. She looks at his giant hands and asks: *"Ethan... what is a Human? Nya says humans built the stars. Are they all like you?"* Ethan stares at his scarred knuckles. *"Humans are monsters who lock each other in iron cages and burn kids when they're in a hurry. You don't want to meet them."* Tania rests her forehead against his arm: *"You didn't burn us."*
+- **Narrative Beat:** Late at night, Tania sits atop the ship's wing with Ethan while soldering fiber lines. She looks at his giant hands and asks: *"Ethan... what is a Human? Eve says humans built the stars. Are they all like you?"* Ethan stares at his scarred knuckles. *"Humans are monsters who lock each other in iron cages and burn kids when they're in a hurry. You don't want to meet them."* Tania rests her forehead against his arm: *"You didn't burn us."*
 
 ---
 
@@ -102,7 +102,7 @@ flowchart TD
 
 #### Scene 4.3 — *Selfish Cargo*
 - **Setting:** Shuttle Boarding Ramp.
-- **Narrative Beat:** Ethan panics. He grabs Tania by her tunic collar and drags Lily kicking and screaming toward his shuttle: *"Get in! If we leave now, I can keep the two of you safe!"* But through the smoke, he sees Nya standing in front of the nursery hut, spreading her thin arms to protect unconscious toddlers as a spider-legged harvester stomps toward her. Ethan freezes. Twenty years of prison discipline shatter.
+- **Narrative Beat:** Ethan panics. He grabs Tania by her tunic collar and drags Lily kicking and screaming toward his shuttle: *"Get in! If we leave now, I can keep the two of you safe!"* But through the smoke, he sees Eve standing in front of the nursery hut, spreading her thin arms to protect unconscious toddlers as a spider-legged harvester stomps toward her. Ethan freezes. Twenty years of prison discipline shatter.
 
 ---
 
@@ -118,7 +118,7 @@ flowchart TD
 
 #### Scene 5.3 — *The Ark Blueprint*
 - **Setting:** Subterranean Colony Vault.
-- **Narrative Beat:** Nya and Tania lead Ethan into an ancient excavation site beneath the village: the half-buried hull of an old colonial evacuation transport (*The Ark*). Tania reveals that with her transmutation skills and the village's energy crystals, she can lift the entire population into orbit—but they need three days of fuel refinement and an iron wall on the surface.
+- **Narrative Beat:** Eve and Tania lead Ethan into an ancient excavation site beneath the village: the half-buried hull of an old colonial evacuation transport (*The Ark*). Tania reveals that with her transmutation skills and the village's energy crystals, she can lift the entire population into orbit—but they need three days of fuel refinement and an iron wall on the surface.
 
 ---
 
@@ -142,7 +142,7 @@ flowchart TD
 
 #### Scene 7.1 — *The Ark Rises*
 - **Setting:** Launch Silo Ridge.
-- **Narrative Beat:** All 10,000 Niiikos are sealed inside the Ark. Nya takes the pilot console. The massive colonial engines ignite, blowing away the canopy as the vessel slowly heaves into the stormy sky.
+- **Narrative Beat:** All 10,000 Niiikos are sealed inside the Ark. Eve takes the pilot console. The massive colonial engines ignite, blowing away the canopy as the vessel slowly heaves into the stormy sky.
 
 #### Scene 7.2 — *Target Altitude Locked*
 - **Setting:** Ridge AA Battery Overlook.

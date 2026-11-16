@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "GameDesigner/Mobile game/Niiiko vs Human/Niiiko vs Human GDD.md",
+                "file": "GameDesigner/Mobile game/Niiiko Village/Niiiko Village GDD.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Niiiko vs Human GDD"
+              "title": "Niiiko Village GDD"
             }
           },
           {
@@ -230,13 +230,18 @@
       "bases:Create new base": false
     }
   },
-  "active": "9faf3ed7ffdc6d71",
+  "active": "638f47e4201abd2c",
   "lastOpenFiles": [
-    "GameDesigner/Mobile game/Niiiko vs Human/watermarked_img_14643546511078821460.png",
-    "GameDesigner/Mobile game/Niiiko vs Human/Demo Map.png",
-    "GameDesigner/Mobile game/Niiiko vs Human/Raw GDD.md",
     "GameDesigner/Mobile game/Niiiko vs Human/Niiiko vs Human GDD.md",
+    "GameDesigner/Mobile game/Niiiko vs Human/Raw GDD.md",
+    "GameDesigner/Mobile game/Niiiko vs Human/Untitled.jpg",
+    "GameDesigner/Mobile game/Niiiko vs Human/watermarked_img_14643546511078821460.png",
     "GameDesigner/Mobile game/Sample/SampleGDD.md",
+    "GameDesigner/Mobile game/Niiiko vs Human/Demo Map.png",
+    "WorldDesigner/World of Niiiko/Characters/Eve(The cat).md",
+    "GameDesigner/Mobile game/Niiiko Village/Niiiko Village GDD.md",
+    "GameDesigner/Untitled",
+    "GameDesigner/Mobile game/Niiiko Village",
     "GameDesigner/About Game Design.md",
     "GameDesigner/Mobile game/Neko Seek.md",
     "GameDesigner/Mobile game/Niiiko vs Human",
@@ -248,7 +253,6 @@
     "GameDesigner/PC Game/Forever Alone About.md",
     "GameDesigner/Mobile game/Castle.md",
     "GameDesigner/PC Game/Image ref/At Mai Room.jpg",
-    "WorldDesigner/World of Niiiko/Characters/Tonicat Felidae (The cat).md",
     "WorldDesigner/World of Niiiko/World of Niiiko.md",
     "WorldDesigner/World of Niiiko/Characters/Lily.md",
     "WorldDesigner/World of Niiiko/Characters/Tania.md",
@@ -271,9 +275,6 @@
     "GameDesigner/PC Game/Image ref",
     "GameDesigner/PC Game/New folder",
     "GameDesigner/PC Game",
-    "WorldDesigner/World of human/World of human.md",
-    "WorldDesigner/World of human/Characters",
-    "WorldDesigner/World of human",
-    "Untitled.md"
+    "WorldDesigner/World of human/World of human.md"
   ]
 }

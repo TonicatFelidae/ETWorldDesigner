@@ -14,7 +14,7 @@
 
 ```mermaid
 graph TD
-    Ethan["Ethan (Inmate #7412)\nProtagonist / Shield"] <-->|Gentle Care & Moral Anchor| Nya["Nya (The Caretaker)\nVillage Leader"]
+    Ethan["Ethan (Inmate #7412)\nProtagonist / Shield"] <-->|Gentle Care & Moral Anchor| Eve["Evelyn / Eve (The Caretaker)\nVillage Leader"]
     Ethan <-->|Adoration & Gunpowder Co-Creation| Tania["Tania (The Inventor)\nProdigy Mechanic"]
     Ethan <-->|Hostility to Reluctant Love / Debt| Lily["Lily (The Collector)\nFeral Scavenger"]
     Ethan <-->|Medicine & Chemical Refining| Mimi["Mimi (The Herbalist)\nNEW CHARACTER"]
@@ -41,8 +41,9 @@ graph TD
 
 ---
 
-### Nya (Formerly Tonicat, The Enchanter / The Caretaker)
+### Evelyn / Eve (Formerly Tonicat / Nya, The Enchanter / The Caretaker)
 - **Role:** Village Leader & Head Researcher
+- **Names:** Full Name: Evelyn | Common / Short Name: Eve
 - **Physical Profile:** Age ~20 (Niiiko maturity) | Height: 1.20m | Weight: 24 kg | Cream-white fur, gentle amber eyes, wears an oversized human lab coat.
 - **Base Attributes:** Cuteness: 100/100 | Physical Power: 2/100 | Magic Power: 2/100
 - **Signature Quote:** *"Hmmm, what should I eat today?"*
