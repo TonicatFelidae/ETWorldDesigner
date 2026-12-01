@@ -265,6 +265,18 @@ Progression unfolds across real-world global regions where players topple local 
 - **Regional Relic Synergy:**
   - Collecting all 3 Relics in Chapter 1 unlocks the **Southeast Asia Grand Sovereign Trophy**, providing an account-wide `+15% EXP` bonus and granting the exclusive **UR Scientist Niiiko Skin**.
 
+#### Stage Badges, Round Score & Clear Count (`winTime`)
+Each World Map round displays its conquest status, clear count (`Time clear`), and earned mastery **Badge** tier:
+
+| Tier Level | Badge Name | Unlock Condition (`conditionWinTime`) |
+| :--- | :--- | :--- |
+| **`0`** | **Copper** | Configured in `GameData.badges` (default: `1` win) |
+| **`1`** | **Silver** | Configured in `GameData.badges` (default: `5` wins) |
+| **`2`** | **Gold** | Configured in `GameData.badges` (default: `10` wins) |
+
+- **Saved Round Progress (`UserDat`):** Only per-round **`score`** and **`winTime`** (number of times won/cleared) are persisted in `UserDat` (`RoundProgressDat`).
+- **Derived Badge Rule (Do Not Persist Badges):** Badges are **NOT** saved in `UserDat`. Instead, the earned badge tier for a round is calculated dynamically from the saved `winTime` compared against `BadgeData.conditionWinTime` *(badge calculation logic to be implemented in a later pass)*.
+
 ### (6) Collection & Main Menu Cat Unlocking (EXP System)
 The **Niiiko Research Codex & Lab Roster** allows players to spend accumulated **EXP (Currency 2)** in the Main Menu to unlock new cats / cat-girls for their deployment deck.
 
